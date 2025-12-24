@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import React, { useState, useEffect, useRef } from "react";
 
 export default function PreviousValueExample() {
@@ -11,6 +12,7 @@ export default function PreviousValueExample() {
 
     return (
         <div>
+            <Link href="/counter">to test redux</Link>
             <p>Current: {count}</p>
             <p>Previous: {prevCountRef.current}</p>
             <button onClick={() => setCount(count + 1)}>Increment</button>
